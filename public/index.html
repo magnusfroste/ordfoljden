@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<title>Ordföljden – bygg engelska meningar, engelska åk 7–9</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Ordföljden i engelska åk 7–9: orden ligger i oordning – tryck dem i rätt ordning och bygg meningen. Påståenden, frågor och adverbial. Frågan skrivs och läses upp.">
+<meta name="theme-color" content="#FBF7EF">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="startskarm">
+  <div class="startinre">
+    <div id="startkotte" aria-hidden="true"></div>
+    <h1>Ordföljden</h1>
+    <p class="starttext">På engelska står orden i en bestämd ordning. Här ligger orden i oordning och du trycker dem i rätt ordning så att meningen blir rätt. Du får veta vad meningen betyder på svenska. Rätt svar ger en stjärna, och fel kostar inget: orden går tillbaka och du försöker igen.</p>
+    <button id="spela" class="play" type="button">Spela</button>
+    <p class="starttext liten">Åk 7–9, engelska. En runda tar ungefär fem minuter.</p>
+    <div class="larare">
+      <h2>För dig som är vuxen</h2>
+      <p><strong>Lgr22, engelska åk 7–9:</strong> ”Språkliga företeelser, däribland uttal, grammatiska strukturer och satsbyggnad, ord med olika stilvärden och fasta språkliga uttryck samt stavning, i det språk eleverna möter.” (EN.7-9.2.7)</p>
+      <p>Appen tränar engelsk ordföljd och satsbyggnad i tre nivåer. Nivå 1: enkla påståenden (subjekt – verb – resten), till exempel <em>The dog eats the bone</em>. Nivå 2: frågor, där hjälpverbet eller frågeordet flyttar fram (Do you like pizza? Where does she live?). Nivå 3: adverbials och nekandens plats – tidsadverbet står före verbet (She always walks), men efter verbet <em>be</em> (She is never late), och nekande presens byggs med does not.</p>
+      <p>Orden trycks i ordning; ett fel kostar ingen stjärna – den rätta inledningen står kvar, resten går tillbaka, och efter två försök pulserar nästa ord. Men ingenstans står svaret färdigt att skriva av. Frågan skrivs och läses upp, så appen fungerar med ljudet avstängt. Kunskapskrav: Skolverket, Lgr22. Källor till språkbruket: engelsk grammatik för åk 7–9 (hjälpverb, do-omskrivning, frekvensadverbialens plats). Inga konton, ingen reklam, inga länkar ut, inga uppgifter om barn.</p>
+    </div>
+  </div>
+</div>
+
+<header id="hud" hidden>
+  <button id="nivaKnapp" type="button" aria-label="Byt nivå">Nivå 1</button>
+  <span class="stjarna" aria-hidden="true">★</span><span id="stjarnText" aria-label="stjärnor i denna nivå">0</span>
+  <span id="prickar" aria-hidden="true"></span>
+  <button id="ljud" type="button" aria-label="Stäng av ljudet" aria-pressed="true">🔊</button>
+</header>
+
+<main id="spel" hidden>
+  <p id="fragText">Bygg den engelska meningen:</p>
+  <p id="svText" aria-live="polite"></p>
+  <div id="mening" aria-label="Meningen du bygger"></div>
+  <div id="bricka" aria-label="Ord att trycka på"></div>
+  <p id="svarText" aria-live="polite"></p>
+  <div id="nastarad">
+    <button id="nasta" type="button" hidden>Nästa</button>
+  </div>
+</main>
+
+<div id="ruta" hidden>
+  <div class="ruteinre">
+    <div id="rutaKotte" aria-hidden="true"></div>
+    <p id="rutaText"></p>
+    <div id="rutaSiffra"></div>
+    <button id="rutaKnapp" type="button" aria-label="Nästa nivå">↻</button>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="ljud/lines.js"></script>
+<script src="ljud/rosten.js"></script>
+<script src="app.js"></script>
+<script src="https://www.skolappar.org/kotten.js" defer></script>
+</body>
+</html>

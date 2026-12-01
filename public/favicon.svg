@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Ordföljden">
+  <rect x="0" y="0" width="512" height="512" rx="96" fill="#B45309"/>
+  <rect x="96" y="236" width="210" height="44" rx="22" fill="#FBF7EF"/>
+  <polygon points="286,176 286,340 430,258" fill="#FBF7EF"/>
+  <circle cx="150" cy="150" r="26" fill="#E8B94A"/>
+</svg>

@@ -1,0 +1,246 @@
+[
+ {
+  "text": "Ordföljden. Här bygger du engelska meningar av ord som ligger i oordning. Tryck på orden i rätt ordning, precis som de ska stå i meningen. Du får veta vad meningen betyder på svenska. Rätt svar ger en stjärna, och fel kostar inget: orden går tillbaka och du försöker igen.",
+  "röst": "sv"
+ },
+ {
+  "text": "Nivå 1. Bygg meningen. Subjektet står först.",
+  "röst": "sv"
+ },
+ {
+  "text": "Nivå 2. Nu är det frågor. Tänk på var hjälpverbet står.",
+  "röst": "sv"
+ },
+ {
+  "text": "Nivå 3. Nu kommer adverbial och nekande. Tänk på var adverbet står.",
+  "röst": "sv"
+ },
+ {
+  "text": "Titta på brickan som pulserar – det ordet ska stå näst i meningen.",
+  "röst": "sv"
+ },
+ {
+  "text": "Nivån är klar!",
+  "röst": "sv"
+ },
+ {
+  "text": "Alla nivåer klara!",
+  "röst": "sv"
+ },
+ {
+  "text": "Hunden äter benet.",
+  "röst": "sv"
+ },
+ {
+  "text": "The dog eats the bone.",
+  "röst": "en"
+ },
+ {
+  "text": "Börja med vem som gör något – subjektet står först.",
+  "röst": "sv"
+ },
+ {
+  "text": "Flickan läser en bok.",
+  "röst": "sv"
+ },
+ {
+  "text": "The girl reads a book.",
+  "röst": "en"
+ },
+ {
+  "text": "Vem läser? Personen står först i meningen.",
+  "röst": "sv"
+ },
+ {
+  "text": "Vi bor i en liten stad.",
+  "röst": "sv"
+ },
+ {
+  "text": "We live in a small town.",
+  "röst": "en"
+ },
+ {
+  "text": "Först vem, sedan verbet, och platsen sist.",
+  "röst": "sv"
+ },
+ {
+  "text": "Min bror spelar fotboll.",
+  "röst": "sv"
+ },
+ {
+  "text": "My brother plays football.",
+  "röst": "en"
+ },
+ {
+  "text": "Subjektet My brother står före verbet plays.",
+  "röst": "sv"
+ },
+ {
+  "text": "Katten sover på soffan.",
+  "röst": "sv"
+ },
+ {
+  "text": "The cat sleeps on the sofa.",
+  "röst": "en"
+ },
+ {
+  "text": "Var sover katten? Platsen står sist.",
+  "röst": "sv"
+ },
+ {
+  "text": "Farmor bakar en tårta.",
+  "röst": "sv"
+ },
+ {
+  "text": "Grandma bakes a cake.",
+  "röst": "en"
+ },
+ {
+  "text": "Vem bakar? Personen står först.",
+  "röst": "sv"
+ },
+ {
+  "text": "Tycker du om pizza?",
+  "röst": "sv"
+ },
+ {
+  "text": "Do you like pizza?",
+  "röst": "en"
+ },
+ {
+  "text": "Frågan börjar med hjälpverbet Do.",
+  "röst": "sv"
+ },
+ {
+  "text": "Var bor hon?",
+  "röst": "sv"
+ },
+ {
+  "text": "Where does she live?",
+  "röst": "en"
+ },
+ {
+  "text": "Frågeordet Where står allra först.",
+  "röst": "sv"
+ },
+ {
+  "text": "Är din syster hemma?",
+  "röst": "sv"
+ },
+ {
+  "text": "Is your sister at home?",
+  "röst": "en"
+ },
+ {
+  "text": "Verbet Is flyttar fram före subjektet.",
+  "röst": "sv"
+ },
+ {
+  "text": "Kan jag låna din penna?",
+  "röst": "sv"
+ },
+ {
+  "text": "Can I borrow your pen?",
+  "röst": "en"
+ },
+ {
+  "text": "Hjälpverbet Can står först.",
+  "röst": "sv"
+ },
+ {
+  "text": "Vad heter din hund?",
+  "röst": "sv"
+ },
+ {
+  "text": "What is your dog's name?",
+  "röst": "en"
+ },
+ {
+  "text": "Frågeordet What står först.",
+  "röst": "sv"
+ },
+ {
+  "text": "När börjar filmen?",
+  "röst": "sv"
+ },
+ {
+  "text": "When does the film start?",
+  "röst": "en"
+ },
+ {
+  "text": "When, sedan does, subjekt, verb.",
+  "röst": "sv"
+ },
+ {
+  "text": "Hon går alltid till skolan.",
+  "röst": "sv"
+ },
+ {
+  "text": "She always walks to school.",
+  "röst": "en"
+ },
+ {
+  "text": "alltid = always står före verbet walks.",
+  "röst": "sv"
+ },
+ {
+  "text": "Han tycker inte om fisk.",
+  "röst": "sv"
+ },
+ {
+  "text": "He does not like fish.",
+  "röst": "en"
+ },
+ {
+  "text": "Nekande: does not, sedan verbet like.",
+  "röst": "sv"
+ },
+ {
+  "text": "De äter aldrig kött.",
+  "röst": "sv"
+ },
+ {
+  "text": "They never eat meat.",
+  "röst": "en"
+ },
+ {
+  "text": "aldrig = never står före verbet eat.",
+  "röst": "sv"
+ },
+ {
+  "text": "Jag stiger oftast upp tidigt.",
+  "röst": "sv"
+ },
+ {
+  "text": "I usually get up early.",
+  "röst": "en"
+ },
+ {
+  "text": "oftast = usually står före get.",
+  "röst": "sv"
+ },
+ {
+  "text": "Vi spelar ibland tennis på söndagar.",
+  "röst": "sv"
+ },
+ {
+  "text": "We sometimes play tennis on Sundays.",
+  "röst": "en"
+ },
+ {
+  "text": "ibland = sometimes före play; tiden på söndagar sist.",
+  "röst": "sv"
+ },
+ {
+  "text": "Hon är aldrig sen.",
+  "röst": "sv"
+ },
+ {
+  "text": "She is never late.",
+  "röst": "en"
+ },
+ {
+  "text": "Efter is står never efter verbet: is never.",
+  "röst": "sv"
+ }
+]
